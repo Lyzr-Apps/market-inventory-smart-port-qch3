@@ -1,0 +1,54 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "marketing_ideas_agent",
+      "type": "Agent",
+      "label": "Marketing Ideas Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69996042746ef9435cac7ee6"
+    },
+    {
+      "id": "inventory_assistant_agent",
+      "type": "Agent",
+      "label": "Inventory Assistant Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69996043bbc45d3372ca0af1"
+    },
+    {
+      "id": "marketing_output",
+      "type": "Output",
+      "label": "Campaign Ideas Output",
+      "nodeCategory": "end"
+    },
+    {
+      "id": "inventory_output",
+      "type": "Output",
+      "label": "Inventory Response Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "marketing_ideas_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "inventory_assistant_agent"
+    },
+    {
+      "source": "marketing_ideas_agent",
+      "target": "marketing_output"
+    },
+    {
+      "source": "inventory_assistant_agent",
+      "target": "inventory_output"
+    }
+  ]
+}

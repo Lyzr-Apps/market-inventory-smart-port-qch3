@@ -1,0 +1,14 @@
+{
+  "agents": {
+    "marketing_ideas_agent": {
+      "agent_id": "69996042746ef9435cac7ee6",
+      "name": "Marketing Ideas Agent",
+      "type": "independent"
+    },
+    "inventory_assistant_agent": {
+      "agent_id": "69996043bbc45d3372ca0af1",
+      "name": "Inventory Assistant Agent",
+      "type": "independent"
+    }
+  }
+}

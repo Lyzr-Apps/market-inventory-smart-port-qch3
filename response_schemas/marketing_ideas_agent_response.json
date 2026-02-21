@@ -1,0 +1,40 @@
+{
+  "agent_name": "Marketing Ideas Agent",
+  "agent_id": "69996042746ef9435cac7ee6",
+  "description": "Generates creative social media campaign ideas, content calendars, hashtag strategies, and promotional concepts tailored to the user's retail business, target audience, and product focus",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "campaigns": [
+      {
+        "campaign_title": "string",
+        "platform": "string",
+        "content_type": "string",
+        "description": "string",
+        "suggested_caption": "string",
+        "hashtags": [
+          "string"
+        ],
+        "posting_schedule": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "campaigns": [
+      {
+        "campaign_title": "sample string",
+        "platform": "sample string",
+        "content_type": "sample string",
+        "description": "sample string",
+        "suggested_caption": "sample string",
+        "hashtags": [
+          "sample string"
+        ],
+        "posting_schedule": "sample string"
+      }
+    ],
+    "summary": "sample string"
+  }
+}

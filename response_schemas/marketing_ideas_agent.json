@@ -1,0 +1,21 @@
+{
+  "agent_name": "Marketing Ideas Agent",
+  "agent_id": "69996042746ef9435cac7ee6",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "campaigns": [
+      {
+        "campaign_title": "string",
+        "platform": "string",
+        "content_type": "string",
+        "description": "string",
+        "suggested_caption": "string",
+        "hashtags": ["string"],
+        "posting_schedule": "string"
+      }
+    ],
+    "summary": "string"
+  }
+}

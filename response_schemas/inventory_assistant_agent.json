@@ -1,0 +1,21 @@
+{
+  "agent_name": "Inventory Assistant Agent",
+  "agent_id": "69996043bbc45d3372ca0af1",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "action": "string",
+    "message": "string",
+    "products": [
+      {
+        "name": "string",
+        "sku": "string",
+        "category": "string",
+        "quantity": "number",
+        "price": "number",
+        "status": "string"
+      }
+    ]
+  }
+}
